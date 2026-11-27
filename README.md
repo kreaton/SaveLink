@@ -13,6 +13,8 @@
 
 Paste or drag a link into SaveLink. It finds the page's title and best icon, and makes a shortcut on your Desktop. Your favourite sites then sit on the Desktop looking like apps, instead of a row of identical browser icons.
 
+▶️ **[Watch the video on YouTube](https://youtu.be/bnFzlCXYfUo)**
+
 **[⬇ Download SaveLink for Windows](https://github.com/kreaton/SaveLink/releases/latest/download/SaveLink-win-Setup.exe)** (Windows 10 or 11, 64-bit)
 
 ## What it does
