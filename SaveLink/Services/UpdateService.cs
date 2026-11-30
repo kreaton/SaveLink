@@ -9,7 +9,7 @@ namespace SaveLink.Services;
 /// </summary>
 public sealed class UpdateService
 {
-    private const string RepoUrl = "https://github.com/kreaton/SaveLink";
+    internal const string RepoUrl = "https://github.com/kreaton/SaveLink";
 
     private readonly UpdateManager _manager = new(new GithubSource(RepoUrl, accessToken: null, prerelease: false));
     private UpdateInfo? _available;
