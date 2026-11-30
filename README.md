@@ -31,7 +31,7 @@ Paste or drag a link into SaveLink. It finds the page's title and best icon, and
 2. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**. The warning appears because the installer isn't code-signed.
 3. SaveLink installs just for you, adds Desktop and Start menu shortcuts, and starts. If the .NET 10 Desktop Runtime is missing, the setup installs it too, and Windows may ask for permission.
 
-**Updates:** when a new version is out, an **Update to v…** link appears at the bottom of the window. Click it, and SaveLink updates and restarts.
+**Updates:** SaveLink checks for a new version each time it starts, downloads it in the background and installs it when you close the window. To update right away, click the **Update to v…** link that appears at the bottom of the window, and SaveLink updates and restarts.
 
 **Uninstall:** use **Settings → Apps → Installed apps**. Your shortcuts and saved icons stay where they are, because they're your files.
 
