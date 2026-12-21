@@ -5,7 +5,6 @@ on:
     branches: [main]
     # Only changes to the app make a new release. SaveLink/Help.md is embedded in the app, so it's not listed.
     paths-ignore:
-      - 'Promo/**'
       - 'docs/**'
       - 'Packaging/**'
       - 'README.md'

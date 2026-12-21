@@ -79,7 +79,6 @@ dotnet run --project SaveLink
 ```
 
 - [Building, releasing and publishing to the Microsoft Store](docs/DEVELOPMENT.md)
-- [The promo video](Promo/README.md), made with Remotion
 
 Bug reports and ideas are welcome in [Issues](https://github.com/kreaton/SaveLink/issues).
 
@@ -96,5 +95,5 @@ SaveLink is an independent, personal project developed by Per Hejndorf. It is no
 
 ### Third-party notices and asset provenance
 
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) lists every third-party library, font and online service the project uses, with version, licence, source and whether it was modified. It also records where the icons, images, audio and video came from and how they are licensed. A few assets are not covered by the MIT License; [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) marks them and states their terms.
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) lists every third-party library, font and online service the project uses, with version, licence, source and whether it was modified. It also records where the icons, images, audio and video came from and how they are licensed.
 <!-- notices:end -->

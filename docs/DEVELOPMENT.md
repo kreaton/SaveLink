@@ -22,7 +22,6 @@ For a stand-alone exe without an installer, see [`SaveLink/PublishRelease.md`](.
 | `SaveLink/BuildRelease.ps1` | Builds, packs and publishes a release with Velopack |
 | `.github/workflows/release.yml` | Runs `BuildRelease.ps1` on GitHub Actions |
 | `Packaging/` | Store package manifest, logo images and build scripts |
-| `Promo/` | The promo video, a [Remotion](https://www.remotion.dev) project |
 | `docs/images/` | Logo and screenshots for the README |
 
 The help text uses a small Markdown subset: `#` title (the paragraph after it is the subtitle), `##` headings, `1.` steps, `-` bullets, plain paragraphs, `**bold**` and `` `code` ``. Lines that continue without a blank line are joined.
@@ -37,7 +36,7 @@ Versions look like **1.0.42**, and the bottom of the window shows the full build
 
 ## Releases (GitHub and Velopack)
 
-Every push to `main` that changes the app builds it on GitHub Actions and publishes a new release, one patch version higher than the last ([`release.yml`](../.github/workflows/release.yml)). Pushes that only touch `Promo/`, `docs/`, `Packaging/` or the top-level documents don't make a release. You can also start a release by hand from the repository's **Actions** tab.
+Every push to `main` that changes the app builds it on GitHub Actions and publishes a new release, one patch version higher than the last ([`release.yml`](../.github/workflows/release.yml)). Pushes that only touch `docs/`, `Packaging/` or the top-level documents don't make a release. You can also start a release by hand from the repository's **Actions** tab.
 
 The release is framework-dependent (win-x64). [Velopack](https://velopack.io)'s setup installs the .NET 10 Desktop Runtime if it's missing.
 
