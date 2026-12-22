@@ -5,7 +5,9 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/SaveLink?style=flat&logo=github&color=yellow)](https://github.com/kreaton/SaveLink/stargazers)
 
-⭐ If SaveLink earns a place on your machine, [star it on GitHub](https://github.com/kreaton/SaveLink) — it's free, made by one developer, and stars are how other people find it.
+⭐ If SaveLink earns a place on your machine, [star it on GitHub](https://github.com/kreaton/SaveLink) — it's free, made by one developer, and stars are how other people find it. I'd also be grateful if you <a href="https://www.buymeacoffee.com/phejndorf"><img src="https://img.shields.io/badge/buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black" alt="buy me a coffee ☕" align="top"></a> to show your appreciation.
+
+⬇️ **[Download the installer](https://github.com/kreaton/SaveLink/releases/latest/download/SaveLink-win-Setup.exe)** · [How to install](#install)
 
 ![SaveLink: any web address as a desktop shortcut with the site's own icon](docs/images/banner.png)
 
@@ -27,13 +29,13 @@ Paste or drag a link into SaveLink. It finds the page's title and best icon, and
 
 ## Install
 
-1. Download **[SaveLink-win-Setup.exe](https://github.com/kreaton/SaveLink/releases/latest/download/SaveLink-win-Setup.exe)** and run it.
-2. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**. The warning appears because the installer isn't code-signed.
-3. SaveLink installs just for you, adds Desktop and Start menu shortcuts, and starts. If the .NET 10 Desktop Runtime is missing, the setup installs it too, and Windows may ask for permission.
+**[Download the installer](https://github.com/kreaton/SaveLink/releases/latest/download/SaveLink-win-Setup.exe)** and run it. If your PC doesn't have the .NET 10 Desktop Runtime yet, the installer adds it.
 
-**Updates:** SaveLink checks for a new version each time it starts, downloads it in the background and installs it when you close the window. To update right away, click the **Update to v…** link that appears at the bottom of the window, and SaveLink updates and restarts.
+The installer isn't code-signed and not many people have downloaded it yet, so expect warnings along the way.
 
-**Uninstall:** use **Settings → Apps → Installed apps**. Your shortcuts and saved icons stay where they are, because they're your files.
+The [illustrated install guide](https://kreaton.github.io/WindowsApps/#install) shows each step, and also covers [other blockers](https://kreaton.github.io/WindowsApps/#blocked) such as Smart App Control, antivirus and work PCs.
+
+SaveLink installs just for you and adds Desktop and Start menu shortcuts. If you uninstall it, your shortcuts and saved icons stay where they are, because they're your files.
 
 ## Make a shortcut
 
