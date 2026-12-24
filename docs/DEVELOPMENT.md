@@ -49,7 +49,7 @@ dotnet tool install -g vpk --version 1.3.39-g8d2844f
 
 The result is in `SaveLink\Releases`. Keep the `vpk` version in `release.yml` the same as the Velopack package version in `SaveLink.csproj`.
 
-Installed copies check for a newer release each time they start (`SaveLink/Services/UpdateService.cs`) and offer it at the bottom of the window. This reads public release data with no token, so **the repository must stay public** for updates to work. Store copies and plain exes aren't Velopack installs, so they skip the check.
+Installed copies check for a newer release each time they start (`SaveLink/Updater.cs`), download it in the background and install it when the app closes. A link at the bottom of the window installs it right away. This reads public release data with no token, so **the repository must stay public** for updates to work. Store copies and plain exes aren't Velopack installs, so they skip the check.
 
 ## How browsers are found
 

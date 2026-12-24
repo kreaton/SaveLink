@@ -47,7 +47,6 @@ public sealed class MainForm : Form
     private readonly Label _status = new() { TextAlign = ContentAlignment.MiddleCenter };
     private readonly LinkLabel _show = new() { Text = "Show in folder", AutoSize = true, Visible = false };
     private readonly LinkLabel _update = new() { AutoSize = true, Visible = false };
-    private readonly UpdateService _updates = new();
 
     private CancellationTokenSource? _lookupCts;
     private Bitmap? _icon;
@@ -340,29 +339,30 @@ public sealed class MainForm : Form
         _ = ShowUpdateIfAvailableAsync();
     }
 
+    /// <summary>Shows the update link once a newer version has been downloaded. Without a click it installs when the app closes.</summary>
     private async Task ShowUpdateIfAvailableAsync()
     {
-        var version = await _updates.CheckAsync();
-        if (version == null) return;
-        _update.Text = $"Update to v{version}";
-        _update.Visible = true;
-    }
-
-    private async void OnUpdateClicked(object? sender, LinkLabelLinkClickedEventArgs e)
-    {
-        var offer = _update.Text;
-        _update.Enabled = false;
-        _update.Text = "Downloading update…";
         try
         {
-            await _updates.InstallAndRestartAsync();
+            if (await Updater.DownloadLatestAsync() is not { } update || IsDisposed) return;
+            _update.Text = $"Update to v{update.Version}";
+            _update.Visible = true;
         }
-        catch (Exception ex)
+        catch (Exception)
         {
-            _update.Text = offer;
-            _update.Enabled = true;
-            MessageBox.Show(this, $"The update failed: {ex.Message}", "SaveLink", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            // A failed check isn't worth interrupting anyone; the next start tries again.
         }
+    }
+
+    private void OnUpdateClicked(object? sender, LinkLabelLinkClickedEventArgs e)
+    {
+        if (Updater.IsAnotherCopyRunning())
+        {
+            MessageBox.Show(this, "The update is ready. It installs when you close all open copies of SaveLink.",
+                "SaveLink", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            return;
+        }
+        Updater.CloseAndInstall(this);
     }
 
     private void LoadBrowsers()
