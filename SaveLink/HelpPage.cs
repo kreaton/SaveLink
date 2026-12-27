@@ -51,7 +51,11 @@ public sealed class HelpPage : Panel
     {
         using var stream = typeof(HelpPage).Assembly.GetManifestResourceStream("SaveLink.Help.md");
         var markdown = stream == null ? "# Help\n\nThe help text is missing from this build." : new StreamReader(stream).ReadToEnd();
+        return ToRtf(markdown);
+    }
 
+    internal static string ToRtf(string markdown)
+    {
         var r = new RtfWriter();
         MarkdownToRtf(markdown, r);
         return r.ToString();

@@ -100,7 +100,7 @@ public static class BrowserService
     }
 
     /// <summary>"\"C:\x\b.exe\" --arg" or "C:\x\b.exe --arg" -> "C:\x\b.exe", if it exists.</summary>
-    private static string? ExeFromCommand(string? command)
+    internal static string? ExeFromCommand(string? command)
     {
         if (string.IsNullOrWhiteSpace(command)) return null;
         command = Environment.ExpandEnvironmentVariables(command.Trim());

@@ -30,7 +30,7 @@ public sealed class FaviconService
         @"<title[^>]*>(.*?)</title>",
         RegexOptions.IgnoreCase | RegexOptions.Singleline | RegexOptions.Compiled);
 
-    private sealed record Candidate(Uri? Url, byte[]? Data, int Score);
+    internal sealed record Candidate(Uri? Url, byte[]? Data, int Score);
 
     private static HttpClient CreateClient()
     {
@@ -111,7 +111,7 @@ public sealed class FaviconService
         return bytes.Length is > 32 and <= MaxBytes ? bytes : null;
     }
 
-    private static string? ExtractTitle(string html)
+    internal static string? ExtractTitle(string html)
     {
         var m = TitleRx.Match(html);
         if (!m.Success) return null;
@@ -120,7 +120,7 @@ public sealed class FaviconService
         return t.Length > 80 ? t[..80].TrimEnd() : t;
     }
 
-    private static IEnumerable<Candidate> FindIconLinks(string html, Uri baseUri)
+    internal static IEnumerable<Candidate> FindIconLinks(string html, Uri baseUri)
     {
         foreach (Match m in LinkTag.Matches(html))
         {
